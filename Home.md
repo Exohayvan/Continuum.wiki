@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Exohayvan/Continuum/refs/heads/main/img/Continuum-Laying.png" alt="Continuum Banner" width="700">
+  <img src="https://raw.githubusercontent.com/Exohayvan/Continuum/refs/heads/main/img/Continuum-Laying.png" alt="Continuum Banner" width="600">
 </p>
 
 # Continuum Wiki
