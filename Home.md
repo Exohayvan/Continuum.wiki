@@ -1,6 +1,7 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Exohayvan/Continuum/refs/heads/main/img/Continuum-Laying.png" alt="Continuum Banner" width="700">
 </p>
+
 # Continuum Wiki
 
 Continuum is a decentralized platform for hosting, preserving, and recovering game servers.
